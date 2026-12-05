@@ -1,0 +1,9 @@
+{
+  "caterpillars": 0,
+  "cutting_weevil": 1,
+  "die_back": 2,
+  "healthy": 3,
+  "mealybug_pests": 4,
+  "red_rust": 5,
+  "yellow_spot": 6
+}

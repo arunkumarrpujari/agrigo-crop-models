@@ -1,0 +1,10 @@
+{
+  "anthracnose": 0,
+  "bacterial_canker": 1,
+  "cutting_weevil": 2,
+  "die_back": 3,
+  "gall_midge": 4,
+  "healthy": 5,
+  "powdery_mildew": 6,
+  "sooty_mould": 7
+}
